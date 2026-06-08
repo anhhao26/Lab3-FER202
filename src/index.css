@@ -1,31 +1,31 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --bg-primary: #0a0516;
-  --bg-secondary: #120b24;
-  --bg-tertiary: #1b1136;
-  --text-main: #f3f0fa;
-  --text-secondary: #9f93b5;
-  --text-muted: #6e6284;
+  --bg-primary: #090f1c;
+  --bg-secondary: #111a2e;
+  --bg-tertiary: #19253f;
+  --text-main: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
   
-  --primary: #aa3bff;
-  --primary-hover: #c065ff;
-  --primary-light: rgba(170, 59, 255, 0.15);
-  --accent: #00f2fe;
-  --accent-hover: #4facfe;
-  --accent-light: rgba(0, 242, 254, 0.15);
+  --primary: #10b981;
+  --primary-hover: #34d399;
+  --primary-light: rgba(16, 185, 129, 0.12);
+  --accent: #06b6d4;
+  --accent-hover: #22d3ee;
+  --accent-light: rgba(6, 182, 212, 0.12);
   
   --success: #10b981;
   --success-light: rgba(16, 185, 129, 0.15);
-  --success-heavy: #047857;
-  --danger: #ef4444;
-  --danger-light: rgba(239, 68, 68, 0.15);
-  --danger-heavy: #b91c1c;
+  --success-heavy: #064e3b;
+  --danger: #f43f5e;
+  --danger-light: rgba(244, 63, 94, 0.15);
+  --danger-heavy: #9f1239;
   --warning: #f59e0b;
   --warning-light: rgba(245, 158, 11, 0.15);
 
-  --border-color: #2b1f47;
-  --border-focus: #aa3bff;
+  --border-color: #1e293b;
+  --border-focus: #10b981;
   --radius-sm: 8px;
   --radius-md: 16px;
   --radius-lg: 24px;
@@ -33,7 +33,7 @@
   --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.2), 0 2px 4px -1px rgba(0, 0, 0, 0.1);
   --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.15);
   --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
-  --shadow-glow: 0 0 25px rgba(170, 59, 255, 0.3);
+  --shadow-glow: 0 0 25px rgba(16, 185, 129, 0.35);
 
   --font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
@@ -172,7 +172,7 @@ body::after {
 
 /* Card Styling (Glassmorphism) */
 .card {
-  background: rgba(18, 11, 36, 0.85);
+  background: rgba(17, 26, 46, 0.85);
   backdrop-filter: blur(12px);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
@@ -184,7 +184,7 @@ body::after {
 }
 
 .card:hover {
-  border-color: rgba(170, 59, 255, 0.3);
+  border-color: rgba(16, 185, 129, 0.25);
 }
 
 /* Question Header & Progress Bar */
@@ -263,7 +263,7 @@ body::after {
 
 .option-item:hover:not(:disabled) {
   border-color: var(--primary);
-  background-color: rgba(170, 59, 255, 0.05);
+  background-color: rgba(16, 185, 129, 0.06);
   transform: translateY(-2px);
   box-shadow: var(--shadow-sm);
 }
@@ -300,8 +300,8 @@ body::after {
 /* Selection and Correction States */
 .option-selected {
   border-color: var(--primary);
-  background: linear-gradient(90deg, rgba(170, 59, 255, 0.1) 0%, rgba(0, 242, 254, 0.05) 100%);
-  box-shadow: 0 0 15px rgba(170, 59, 255, 0.15);
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.1) 0%, rgba(6, 182, 212, 0.05) 100%);
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
 }
 
 .option-selected .option-letter {
@@ -361,7 +361,7 @@ body::after {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--primary) 0%, #8b1eff 100%);
+  background: linear-gradient(135deg, var(--primary) 0%, #047857 100%);
   color: #fff;
 }
 

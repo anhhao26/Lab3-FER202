@@ -13,7 +13,7 @@ class Score extends React.Component {
 
   handleShare() {
     const { score, totalQuestions } = this.props;
-    const shareText = `I scored ${score}/${totalQuestions} on the Supercharged Quiz App! Check it out! 🏆✨`;
+    const shareText = `I scored ${score}/${totalQuestions} on MindPulse Arena! Check it out! 🏆✨`;
     
     navigator.clipboard.writeText(shareText)
       .then(() => {

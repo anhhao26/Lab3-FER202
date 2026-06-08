@@ -177,8 +177,8 @@ class QuizApp extends React.Component {
         {/* Navigation Tabs */}
         <header className="quiz-header-bar">
           <div className="app-branding">
-            <h1 className="brand-title">Supercharged Quiz Studio</h1>
-            <p className="brand-subtitle">Test your knowledge or build custom quiz challenges</p>
+            <h1 className="brand-title">MindPulse Arena</h1>
+            <p className="brand-subtitle">Power up your intellect with dynamic trivia decks</p>
           </div>
           
           <nav className="tab-navigation">
